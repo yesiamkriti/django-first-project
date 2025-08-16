@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'base_app/css/main.css' %}">
+    <title>{% block title %}{% endblock title %}</title>
+</head>
+<body>
+    {% block navbar %}
+     {% include "base_app/components/navbar.html" %}
+    {% endblock navbar %}
+
+    {% block hero %}
+    {% include "base_app/components/hero.html" %}
+    {% endblock hero %}
+    
+    {% block maincontent %} 
+    {% endblock maincontent %}
+    
+    {% block footer %} 
+    {% include "base_app/components/footer.html" %}
+    {% endblock footer%}
+</body>
+</html>
